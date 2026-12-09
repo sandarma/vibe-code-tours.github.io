@@ -23,7 +23,10 @@
     "gallery": "Gallery",
     "projects": "Projects",
     "blog": "Blog",
-    "resources": "Resources"
+    "resources": "Resources",
+    "community": "Community",
+    "personalProjects": "Personal projects",
+    "teamProjects": "Team projects"
   },
   "footer": {
     "rights": "© 2026 Vibe Code Tours",
